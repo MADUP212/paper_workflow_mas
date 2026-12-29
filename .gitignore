@@ -1,0 +1,28 @@
+# Secrets : jamais dans Git
+.Renviron
+.env
+*.key
+
+# Données sensibles et documents d'éthique : hors du dépôt (cartes/23_ethique_donnees.md)
+data/sensible/
+ethique/
+
+# Environnement R
+renv/library/
+renv/staging/
+.Rhistory
+.RData
+.Rproj.user/
+
+# Sorties de compilation
+*_cache/
+*_files/
+.quarto/
+
+# Fichiers lourds et PDF des textes (ils restent dans Zotero)
+*.pdf
+!redaction/*_approuve_*.pdf
+
+# Système
+.DS_Store
+Thumbs.db
